@@ -1,0 +1,30 @@
+{
+  "models": {
+    "claude_standard": "auto",
+    "claude_hard": "auto",
+    "codex_standard": "auto",
+    "codex_oracle": "auto"
+  },
+  "efforts": {
+    "implement": {
+      "primary": "medium",
+      "fallback": "medium"
+    },
+    "implement_hard": {
+      "primary": "high",
+      "fallback": "high"
+    },
+    "verify": {
+      "primary": "medium",
+      "fallback": "high"
+    },
+    "oracle": {
+      "primary": "high",
+      "fallback_codex": "high",
+      "fallback_claude": "high"
+    }
+  },
+  "isolated_cooldown_roles": [
+    "codex_oracle"
+  ]
+}
